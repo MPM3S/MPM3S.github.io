@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../../../img/mkdocs/logo.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -2743,7 +2743,7 @@ disappears when MPM3S.jl is made public. To make the token:</p>
 <h2 id="1-install-the-container">1. Install the container<a class="headerlink" href="#1-install-the-container" title="Permanent link">¶</a></h2>
 <p><strong>On your HPC</strong> (see <a href="../singularity/">Singularity / Apptainer</a> for the full description), log in to the GitHub
 container registry:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>singularity<span class="w"> </span>remote<span class="w"> </span>login<span class="w"> </span>--username<span class="w"> </span>&lt;github-username&gt;<span class="w"> </span>docker://ghcr.io
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>singularity<span class="w"> </span>registry<span class="w"> </span>login<span class="w"> </span>--username<span class="w"> </span>&lt;github-username&gt;<span class="w"> </span>docker://ghcr.io
 </code></pre></div>
 <p>The login asks for the token as the password, and is remembered until the token expires. If <code>singularity</code> is not
 found, load it first, e.g. <code>module load apptainer</code>.</p>
