@@ -20,7 +20,7 @@ Read [Before you start](hpc.md#before-you-start) first.
 container registry:
 
 ```bash
-singularity remote login --username <github-username> docker://ghcr.io
+singularity registry login --username <github-username> docker://ghcr.io
 ```
 
 The login asks for the token as the password, and is remembered until the token expires. If `singularity` is not
