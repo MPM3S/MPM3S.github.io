@@ -123,7 +123,10 @@ nav:
           - Ghost stabilisation: docs/TechnicalReferences/ghostStabilisation.md
       # - Static weak form: docs/TechnicalReferences/StaticWeakForm.md
       # - Static weak form with normal contact: docs/TechnicalReferences/StaticWeakFormNormalContact.md
-  - Understanding the software: docs/Understanding.md
+  - Understanding the software:
+      - Overview: docs/Understanding.md
+      - FAQs: docs/Understanding/faqs.md
+      - Known issues: docs/Understanding/known_issues.md
   - Contributors: docs/Contributors.md
   - Cite this work: docs/Cite.md
   - About the project: project.md
