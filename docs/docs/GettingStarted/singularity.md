@@ -49,7 +49,7 @@ Check that your machine has Singularity or Apptainer by typing into your command
 --8<-- "container_login.md"
 
 ```bash
-singularity remote login --username <github-username> docker://ghcr.io
+singularity registry login --username <github-username> docker://ghcr.io
 ```
 
 ## 3. Make a working folder
